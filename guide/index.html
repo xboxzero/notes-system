@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Guide — CapturePad</title>
+<meta name="description" content="A practical guide to capturing knowledge, ideas, and philosophical concepts during meetings and brainstorming. Cornell, brainwriting, Zettelkasten, PARA.">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%235a7a4e'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-size='36' text-anchor='middle' fill='%23fffdf7'%3EC%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="site-header">
+  <a href="../index.html" class="brand">Capture<span>Pad</span></a>
+  <nav>
+    <a href="../app/index.html">Open app</a>
+    <a href="index.html">Guide</a>
+    <a href="https://github.com/xboxzero/notes-system" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+</header>
+
+<main class="guide-layout">
+  <aside class="guide-nav">
+    <h4>Contents</h4>
+    <ul>
+      <li><a href="#intro">Why this guide</a></li>
+      <li><a href="#capture">1. Real-time capture</a></li>
+      <li><a href="#brainstorm">2. Brainstorming</a></li>
+      <li><a href="#concepts">3. Conceptual ideas</a></li>
+      <li><a href="#after">4. After the meeting</a></li>
+      <li><a href="#pitfalls">5. Pitfalls</a></li>
+      <li><a href="#starter">Minimum starter</a></li>
+      <li><a href="#sources">Sources</a></li>
+    </ul>
+    <h4 style="margin-top:20px;">Try it</h4>
+    <ul>
+      <li><a href="../app/index.html">Open CapturePad &rarr;</a></li>
+    </ul>
+  </aside>
+
+  <article class="guide-content">
+    <h1>How to capture ideas in meetings</h1>
+    <p class="tagline" style="color:var(--ink-soft); font-size:1.1rem;">
+      A practical guide for catching knowledge, decisions, and half-formed
+      philosophical concepts before they evaporate.
+    </p>
+
+    <section id="intro">
+      <h2>Why this guide</h2>
+      <p>
+        Most meeting notes capture <em>words</em>, not <em>ideas</em>.
+        Verbatim transcripts feel safe but block real understanding &mdash;
+        your brain spends all its energy on transcription, not on encoding meaning.
+        Conceptual ideas &mdash; an analogy, an unspoken assumption,
+        a question that reframes the problem &mdash; are the most fragile and the most valuable.
+        They disappear within minutes if you only write down the conclusion.
+      </p>
+      <p>
+        This guide is opinionated. It draws from research on note-taking
+        (Cornell, sketchnoting), brainstorming (Osborn, Paulus, de Bono),
+        and conceptual organization (Zettelkasten, PARA, evergreen notes by Andy Matuschak).
+      </p>
+    </section>
+
+    <section id="capture">
+      <h2>1. Real-time capture during meetings</h2>
+
+      <h3>Pick one main note system</h3>
+      <p>The point is not to write everything. Choose a structure that forces you to think a little while you write.</p>
+
+      <ul>
+        <li>
+          <strong>Cornell method.</strong> Page split into three: main notes
+          (right), cue column for tags and questions (left), summary box (bottom).
+          Builds a review step in.
+        </li>
+        <li>
+          <strong>ODAQ frame.</strong> The minimum that fits any meeting:
+          <em>Outcome</em>, <em>Decision</em>, <em>Action</em>, <em>Question</em>.
+          Safest one-liner if you only have time for one thing.
+        </li>
+        <li>
+          <strong>Mind maps.</strong> Good for exploratory talk; weak for linear discussion.
+        </li>
+        <li>
+          <strong>Sketchnoting.</strong> Words + simple icons + arrows. Visuals improve recall.
+        </li>
+      </ul>
+
+      <h3>Visual and shared</h3>
+      <ul>
+        <li><strong>Whiteboard, Miro, or FigJam.</strong> The board <em>is</em> the note. Photo it at the end.</li>
+        <li>
+          <strong>Concept maps</strong> beat mind maps for philosophy because the lines
+          have <em>labels</em> &mdash; "causes", "contradicts", "is an example of". Labeling
+          forces you to name how ideas connect.
+        </li>
+        <li>
+          <strong>Affinity diagrams.</strong> Cluster sticky notes silently first,
+          <em>then</em> label clusters. Don't label too early &mdash; let themes emerge.
+        </li>
+      </ul>
+
+      <h3>AI tools (state of 2026)</h3>
+      <ul>
+        <li><strong>Granola</strong> &mdash; runs locally, no bot joins. You write rough notes; it enhances afterward.</li>
+        <li><strong>Otter.ai</strong> &mdash; high accuracy, strong action-item extraction.</li>
+        <li><strong>Fireflies.ai</strong> &mdash; unlimited free tier, 100+ languages.</li>
+        <li><strong>tl;dv, Fathom, Jamie, Read.ai</strong> &mdash; all solid; differ on integrations.</li>
+      </ul>
+
+      <div class="callout">
+        <strong>Two warnings.</strong> AI captures words, not concepts &mdash; insights
+        come from tone, hesitation, and analogies, which transcripts miss. And always
+        tell people you are recording.
+      </div>
+
+      <h3>Roles &mdash; who writes things down?</h3>
+      <ul>
+        <li><strong>Dedicated scribe</strong> &mdash; highest quality, but the scribe can't fully participate.</li>
+        <li><strong>Rotating note-taker</strong> &mdash; fairer; use a shared template so format stays consistent.</li>
+        <li>
+          <strong>AI + human curator</strong> (the 2026 default) &mdash;
+          AI captures the transcript, one human reviews and edits within 24 hours.
+          The review is the part that matters.
+        </li>
+      </ul>
+    </section>
+
+    <section id="brainstorm">
+      <h2>2. Brainstorming-specific frameworks</h2>
+
+      <p>
+        Osborn's four rules (1953) still hold:
+        <em>(1) defer judgment, (2) go for quantity,
+        (3) welcome wild ideas, (4) build on others' ideas.</em>
+        Post these on the wall before starting.
+      </p>
+
+      <h3>Divergent phase &mdash; generate many ideas</h3>
+      <ul>
+        <li>
+          <strong>Brainwriting 6-3-5.</strong> Six people write three ideas in five minutes,
+          pass paper, repeat five times. Up to 108 ideas in 30 minutes. Studies (Paulus et al.)
+          show brainwriting produces 37&ndash;71% more ideas than verbal brainstorming because
+          it removes "production blocking" (only one person can talk) and evaluation fear.
+        </li>
+        <li><strong>Crazy 8s.</strong> Fold paper into eight, sketch eight ideas in eight minutes. Speed over polish.</li>
+        <li>
+          <strong>SCAMPER.</strong> Push an idea through seven lenses:
+          <em>Substitute, Combine, Adapt, Modify, Put to other use, Eliminate, Rearrange</em>.
+        </li>
+        <li>
+          <strong>"How Might We" questions.</strong> Reframe a problem as an open question
+          ("How might we make first-time setup feel less intimidating?").
+        </li>
+      </ul>
+
+      <h3>Convergent phase &mdash; pick what to keep</h3>
+      <ul>
+        <li><strong>Dot voting.</strong> Each person gets <em>N</em> stickers, places them on the best ideas.</li>
+        <li>
+          <strong>Six Thinking Hats (de Bono).</strong> The whole group wears the same hat
+          at the same time: White (facts), Red (feelings), Black (risks), Yellow (benefits),
+          Green (new ideas), Blue (process). Avoids one person becoming "the negative one".
+        </li>
+        <li>
+          <strong>Affinity diagram + label.</strong> Cluster ideas, name clusters,
+          then prioritize clusters &mdash; not individual ideas.
+        </li>
+      </ul>
+
+      <div class="callout tip">
+        <strong>Default rule.</strong> Silent brainwriting first (5&ndash;10 min alone),
+        group discussion second. Combines the quantity advantage of brainwriting with
+        the build-on-each-other advantage of group. Also protects introverts and
+        non-native speakers who hesitate to interrupt.
+      </div>
+
+      <p>
+        <strong>Capture each phase differently.</strong> During divergence, every idea
+        on a separate sticky (one idea per note &mdash; this matters for clustering later).
+        During convergence, capture the <em>reasoning</em>, not just the choice.
+        "We chose X because Y" is far more useful in three months than just "we chose X".
+      </p>
+    </section>
+
+    <section id="concepts">
+      <h2>3. Capturing philosophical and conceptual ideas</h2>
+
+      <p>
+        Conceptual ideas are fragile. They appear half-formed, often as a metaphor or a question,
+        and they evaporate within minutes if you only write the conclusion. This section is the
+        most important one.
+      </p>
+
+      <h3>Capture the seed, not the summary</h3>
+      <p>When something interesting happens, write down all four:</p>
+      <ol>
+        <li>The <strong>trigger</strong> &mdash; what was said right before.</li>
+        <li>The <strong>raw quote or analogy verbatim</strong>, in quotes.</li>
+        <li>Your <strong>half-formed reaction</strong> &mdash; "this feels like…", "this contradicts…".</li>
+        <li>An <strong>open question</strong> the idea raises.</li>
+      </ol>
+
+      <blockquote>
+        The verbatim quote matters. Paraphrasing kills the texture.
+        Someone saying "the hub is less a server and more a campfire"
+        is doing real conceptual work. The safe paraphrase
+        "the hub is a gathering point" loses everything.
+      </blockquote>
+
+      <h3>Tag your notes with shorthand</h3>
+      <p>Mark each line with a small label. Takes seconds. Turns flat notes into a thinking tool.</p>
+      <ul>
+        <li><code>[C]</code> &mdash; claim</li>
+        <li><code>[A]</code> &mdash; assumption (often unspoken)</li>
+        <li><code>[Q]</code> &mdash; open question</li>
+        <li><code>[!]</code> &mdash; analogy or metaphor</li>
+        <li><code>[?]</code> &mdash; something I don't understand yet</li>
+        <li><code>[&gt;&lt;]</code> &mdash; contradiction with something else said</li>
+      </ul>
+      <p>
+        CapturePad has buttons for these &mdash;
+        <a href="../app/index.html">try it</a>.
+      </p>
+
+      <h3>Dialectical / Socratic capture</h3>
+      <p>For any strong idea, write three things on the same page:</p>
+      <ul>
+        <li><strong>Thesis</strong> &mdash; the claim in its strongest form.</li>
+        <li>
+          <strong>Antithesis</strong> &mdash; the strongest counter-argument.
+          This is <em>steel-manning</em>: state the opposing view as well as
+          its best advocate would.
+        </li>
+        <li><strong>Open question</strong> &mdash; what is still unresolved?</li>
+      </ul>
+
+      <h3>Atomic notes / Zettelkasten</h3>
+      <p>For long-term conceptual work (Niklas Luhmann, Andy Matuschak):</p>
+      <ul>
+        <li><strong>One idea per note.</strong> If a note contains two ideas, split it.</li>
+        <li>
+          <strong>Title the note as a full claim.</strong> Not "Note-taking" but
+          "Verbatim quotes preserve conceptual texture better than paraphrases."
+        </li>
+        <li>
+          <strong>Link densely.</strong> Andy Matuschak: "Evergreen notes
+          should be densely linked." The links <em>are</em> the thinking.
+        </li>
+        <li>
+          <strong>Concept-oriented, not project-oriented.</strong>
+          A note about "campfire as metaphor for shared infrastructure"
+          is reusable across many projects.
+        </li>
+        <li><strong>Let notes evolve.</strong> Edit them when your understanding changes. They are not journal entries.</li>
+      </ul>
+      <p>
+        Recommended tool in 2026: <strong>Obsidian</strong> &mdash;
+        local files, strong plugin ecosystem. Pick one and stay; switching is expensive.
+        <em>Logseq</em> and <em>Roam</em> are also good.
+      </p>
+    </section>
+
+    <section id="after">
+      <h2>4. After the meeting</h2>
+
+      <h3>Raw notes vs. synthesis &mdash; do both, separately</h3>
+      <p>
+        Don't edit during the meeting. Capture raw. Within 24 hours
+        (while it's fresh), do a separate <strong>synthesis pass</strong>:
+      </p>
+      <ul>
+        <li>Fill the Cornell cue column and summary.</li>
+        <li>Promote the most interesting fragments to atomic notes.</li>
+        <li>Write the meeting's key decision and reasoning in plain prose.</li>
+      </ul>
+
+      <div class="callout tip">
+        <strong>The synthesis pass is where learning happens.</strong>
+        Skipping it is the single biggest reason notes feel useless three months later.
+      </div>
+
+      <h3>Build a second brain (PARA + CODE)</h3>
+      <p>Tiago Forte's framework, simplified:</p>
+      <ul>
+        <li>
+          <strong>PARA</strong> for organization &mdash;
+          <em>Projects</em> (deadlines), <em>Areas</em> (ongoing), <em>Resources</em> (interests),
+          <em>Archives</em> (inactive). Conceptual notes live in Resources or Areas.
+        </li>
+        <li>
+          <strong>CODE</strong> for workflow &mdash;
+          <em>Capture &rarr; Organize &rarr; Distill &rarr; Express</em>.
+          The "Express" step (turning notes into a doc, post, or decision)
+          is where notes pay back the time you spent.
+        </li>
+      </ul>
+
+      <h3>Share within 24&ndash;48 hours</h3>
+      <p>A good meeting summary contains:</p>
+      <ul>
+        <li>Outcome.</li>
+        <li>Decisions.</li>
+        <li>Actions, with owners and dates.</li>
+        <li>Open questions.</li>
+        <li>Link to raw notes.</li>
+      </ul>
+      <p>Send to attendees so they can correct misunderstandings while it's fresh.</p>
+    </section>
+
+    <section id="pitfalls">
+      <h2>5. Common pitfalls</h2>
+      <ul>
+        <li>
+          <strong>Over-capturing.</strong> A 12,000-word AI transcript with zero conceptual
+          notes is <em>less</em> knowledge than five good sentences.
+        </li>
+        <li><strong>Trusting AI summaries as truth.</strong> They flatten nuance and miss disagreement.</li>
+        <li>
+          <strong>Tool sprawl.</strong> Notes in Slack, decisions in Notion, ideas in Obsidian,
+          transcripts in Otter &mdash; and nothing connected. Pick <em>one</em> place where
+          conceptual notes live.
+        </li>
+        <li><strong>Capturing without revisiting.</strong> Schedule a weekly 20-minute review.</li>
+        <li><strong>Paraphrasing too early.</strong> Capture raw words first. Abstract later.</li>
+        <li>
+          <strong>No distinction between claim, assumption, question.</strong>
+          Without tags, notes become flat soup.
+        </li>
+        <li><strong>Treating brainstorming as one phase.</strong> Divergence and convergence need different rules.</li>
+        <li><strong>Same person always taking notes.</strong> Rotate, or use AI as scribe so a human can be present.</li>
+      </ul>
+    </section>
+
+    <section id="starter">
+      <h2>A minimum starter setup</h2>
+      <p>If you do nothing else:</p>
+      <ol>
+        <li>
+          <strong>In meetings</strong> &mdash; Cornell page + ODAQ footer +
+          <code>[C][A][Q][!]</code> tags + verbatim quotes when something feels important.
+          (CapturePad does this for you.)
+        </li>
+        <li>
+          <strong>Brainstorming</strong> &mdash; silent brainwriting (5 min) &rarr;
+          share &rarr; cluster on board &rarr; Six Hats for evaluation.
+        </li>
+        <li>
+          <strong>After</strong> &mdash; within 24 hours, write 1&ndash;3 atomic notes
+          in Obsidian, linked to existing notes.
+        </li>
+        <li>
+          <strong>Backup</strong> &mdash; Granola or Otter running quietly,
+          consulted only when needed.
+        </li>
+        <li>
+          <strong>Weekly</strong> &mdash; 20-min review pass to link, tag, and
+          promote orphan notes.
+        </li>
+      </ol>
+      <p>About 20 minutes of overhead per meeting. Captures roughly 80% of the value.</p>
+
+      <p style="margin-top:30px;">
+        <a class="cta" href="../app/index.html">Open CapturePad &rarr;</a>
+      </p>
+    </section>
+
+    <section id="sources">
+      <h2>Sources</h2>
+      <ul style="font-size:0.95rem; line-height:1.6;">
+        <li><a href="https://lsc.cornell.edu/how-to-study/taking-notes/cornell-note-taking-system/">Cornell Note-Taking System &mdash; Cornell LSC</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/6-3-5_Brainwriting">6-3-5 Brainwriting &mdash; Wikipedia</a></li>
+        <li><a href="https://www.atlassian.com/blog/productivity/brainwriting">Brainwriting guide &mdash; Atlassian</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Six_Thinking_Hats">Six Thinking Hats &mdash; Wikipedia</a></li>
+        <li><a href="https://www.nngroup.com/articles/affinity-diagram/">Affinity Diagramming &mdash; Nielsen Norman Group</a></li>
+        <li><a href="https://notes.andymatuschak.org/Evergreen_notes">Evergreen notes &mdash; Andy Matuschak</a></li>
+        <li><a href="https://notes.andymatuschak.org/Evergreen_notes_should_be_densely_linked">Evergreen notes should be densely linked</a></li>
+        <li><a href="https://www.buildingasecondbrain.com/">Building a Second Brain &mdash; Tiago Forte</a></li>
+        <li><a href="https://www.buildingasecondbrain.com/para">PARA Method</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Socratic_method">Socratic Method &mdash; Wikipedia</a></li>
+        <li><a href="https://tldv.io/blog/best-ai-meeting-assistants/">Best AI Meeting Assistants 2026 &mdash; tl;dv</a></li>
+      </ul>
+    </section>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <p>
+    CapturePad &middot; MIT licensed &middot;
+    <a href="https://github.com/xboxzero/notes-system" target="_blank" rel="noopener">source on GitHub</a>
+  </p>
+</footer>
+
+<script>
+  // Highlight active section in sidebar nav
+  const sections = document.querySelectorAll(".guide-content section[id]");
+  const links = document.querySelectorAll(".guide-nav a[href^='#']");
+  const linkMap = {};
+  links.forEach(a => { linkMap[a.getAttribute("href").slice(1)] = a; });
+  const observer = new IntersectionObserver((entries) => {
+    for (const e of entries) {
+      const link = linkMap[e.target.id];
+      if (!link) continue;
+      if (e.isIntersecting) {
+        links.forEach(a => a.classList.remove("active"));
+        link.classList.add("active");
+      }
+    }
+  }, { rootMargin: "-30% 0px -60% 0px", threshold: 0 });
+  sections.forEach(s => observer.observe(s));
+</script>
+</body>
+</html>
